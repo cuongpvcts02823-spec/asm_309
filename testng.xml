@@ -1,0 +1,16 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="AssignmentSuite">
+    <listeners>
+        <listener class-name="com.fpt.tests.ExtentReportListener"/>
+    </listeners>
+    <test name="SmokeTests">
+        <groups>
+            <run>
+                <include name="smoke"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.fpt.tests.WebAutomationTest"/>
+        </classes>
+    </test>
+</suite>
